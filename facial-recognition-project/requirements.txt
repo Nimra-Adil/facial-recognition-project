@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+opencv-python<5
+torch
+torchvision
+scikit-learn
+numpy
+pillow
+streamlit
+streamlit-webrtc
+av
+requests
+matplotlib
+scipy

@@ -1,0 +1,13 @@
+{
+    "embedding_size": 128,
+    "margin": 0.2,
+    "learning_rate": 0.0005,
+    "batch_size": 16,
+    "epochs": 15,
+    "image_height": 62,
+    "image_width": 47,
+    "pixel_scale": "divide_by_255",
+    "threshold": 1.019,
+    "threshold_note": "Experimental verification threshold from semi-hard checkpoint evaluation; not a guarantee of correct real-world identification. Validate with representative enrolled images.",
+    "checkpoint": "saved_model/face_model_semi-hard.pth"
+}
